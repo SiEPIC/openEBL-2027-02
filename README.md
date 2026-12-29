@@ -110,5 +110,5 @@ SEM images will be posted after fabrication, when available.
 The latest merged layout and its [preview image](./merge/) will be available after the first successful aggregation. The link below is maintained automatically by GitHub Actions.
 
 <!-- start-link -->
-Pending first aggregation.
+https://github.com/SiEPIC/openEBL-2027-02/actions/runs/52453120432/artifacts/18115023859
 <!-- end-link -->
